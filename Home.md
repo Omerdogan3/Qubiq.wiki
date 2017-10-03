@@ -15,8 +15,9 @@ Example For Low Poly Design Concept: https://www.pinterest.com/pin/3504364147451
  - Blender, Photoshop
  - Dreamlo
  - Git or another versioning system
- - Brain
 
 ## Installing
-
+ - Install all required tools
+ - Clone this repository
+ - Open local repository in Unity3d
 
